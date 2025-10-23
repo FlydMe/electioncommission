@@ -1,0 +1,7 @@
+pandas
+openpyxl
+playwright
+rapidfuzz
+streamlit # optional for GUI 
+scikit-learn
+joblib 
