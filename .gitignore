@@ -1,6 +1,7 @@
 # Excel output files (generated data)
 *.xlsx
 !ps_reference.csv
+!QC Log.xlsx
 
 # Python cache
 __pycache__/
